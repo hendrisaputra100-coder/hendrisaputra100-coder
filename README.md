@@ -11,7 +11,7 @@ I use Grok Bot agents to deploy and operate production sites on Cloudflare, add 
 ## Featured live work
 
 - **[Jarvis Developer](https://www.jarvisdeveloper.web.id)** — Company site for website and digital-system services for local businesses.
-- **[QRIS checkout](https://www.jarvisdeveloper.web.id/bayar/?paket=compro-basic)** — Live WaroengPay QRIS payment for Jarvis website packages (e-wallets and m-banking).
+- **[QRIS checkout](https://www.jarvisdeveloper.web.id/bayar/?paket=compro-basic)** — Live QRIS payment page for Jarvis website packages (e-wallets and m-banking).
 - **[Kholid Archery Academy](https://kholidarchery.web.id)** — Client web app for an archery academy (React, FastAPI, MongoDB, Cloudflare Pages).
 - **[Dumai Send](https://www.dumaisend.com)** — Local courier operations site for pickup and delivery in Dumai.
 - **[PDSI](https://pdsidumai.com)** — Ship-agency company site for PT Pelayaran Dumai Samudra Indah in Dumai.
@@ -20,7 +20,7 @@ I use Grok Bot agents to deploy and operate production sites on Cloudflare, add 
 
 ## Stack
 
-Cloudflare Workers and Pages, D1 / KV, React, FastAPI, MongoDB, WaroengPay QRIS.
+Cloudflare Workers and Pages, D1 / KV, React, FastAPI, MongoDB, QRIS payments.
 
 ## Contact
 
