@@ -18,6 +18,10 @@ I use Grok Bot agents to deploy and operate production sites on Cloudflare, add 
 - **[Needs-analysis questionnaire](https://kuesioner.jarvisdeveloper.web.id)** — Web questionnaire for a transportation-department application needs analysis.
 - **Example sites:** [car sales](https://www.jarvisdeveloper.web.id/contoh/sales-mobil/), [workshop](https://www.jarvisdeveloper.web.id/contoh/bengkel/), [water depot](https://www.jarvisdeveloper.web.id/contoh/depot-air/), [salon](https://www.jarvisdeveloper.web.id/contoh/salon/).
 
+## Open source
+
+- **[qris-dinamis](https://github.com/hendrisaputra100-coder/qris-dinamis)** — MIT-licensed JavaScript library that embeds an exact rupiah amount in a static QRIS (EMVCo) payload and recomputes the CRC. Zero runtime dependencies; includes a client-side demo.
+
 ## Stack
 
 Cloudflare Workers and Pages, D1 / KV, React, FastAPI, MongoDB, QRIS payments.
